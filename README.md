@@ -6,7 +6,7 @@
 
 - **All icons:** clone this repo or download [`food-icon-pack-free-classic.zip`](https://github.com/michaelbollin/food-icons/releases/latest/download/food-icon-pack-free-classic.zip) from [Releases](https://github.com/michaelbollin/food-icons/releases).
 - **Single SVG:** `icons/ingredients/svg/apple.svg` (swap category and filename; see previews below).
-- **CDN (pinned tag):** `https://cdn.jsdelivr.net/gh/michaelbollin/food-icons@v1.0.0/icons/ingredients/svg/apple.svg`
+- **CDN (pinned tag):** `https://cdn.jsdelivr.net/gh/michaelbollin/food-icons@v1.1.0/icons/ingredients/svg/apple.svg`
 - **Search & preview:** [foodiconpack.com/free-food-icons](https://foodiconpack.com/free-food-icons)
 - **Figma:** duplicate [Food Icon Pack: Free Classic Food Icons (CC BY 4.0)](https://www.figma.com/community/file/1677081129527302796) into your team library
 
