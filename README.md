@@ -832,6 +832,32 @@ Icons by Food Icon Pack (https://foodiconpack.com), CC BY 4.0
 - **Figma Community:** [Free Classic Food Icons (CC BY 4.0)](https://www.figma.com/community/file/1677081129527302796)
 - **Browse & search:** [foodiconpack.com/free-food-icons](https://foodiconpack.com/free-food-icons) (links back to this repo)
 
+## More free icon sets
+
+Same outline style and the same CC BY 4.0 license:
+
+- **[Health & Beauty Icons](https://github.com/michaelbollin/health-beauty-icons)**: 100+ icons for dentistry, clinics, hospitals, spas, hair salons and nutrition. Browse on [healthbeautyicons.com/free-health-icons](https://healthbeautyicons.com/free-health-icons).
+
+  <p>
+    <img src="https://raw.githubusercontent.com/michaelbollin/health-beauty-icons/main/icons/dentistry/png_small/braces.png" width="36" alt="braces" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/health-beauty-icons/main/icons/clinic/png_small/blood_pressure.png" width="36" alt="blood pressure" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/health-beauty-icons/main/icons/hospital/png_small/defibrillator.png" width="36" alt="defibrillator" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/health-beauty-icons/main/icons/beauty/png_small/bath_bomb.png" width="36" alt="bath bomb" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/health-beauty-icons/main/icons/hair-salon/png_small/hair_clippers.png" width="36" alt="hair clippers" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/health-beauty-icons/main/icons/nutrition/png_small/breakfast.png" width="36" alt="breakfast" />
+  </p>
+
+- **[Trade Icons](https://github.com/michaelbollin/sector-icons)**: 120 icons for plumbers, electricians, HVAC, cleaning, landscaping, auto repair and more trades. Browse on [sectoricons.com/free-trade-icons](https://sectoricons.com/free-trade-icons).
+
+  <p>
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/plumber/png_small/pipe_wrench.png" width="36" alt="pipe wrench" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/electrician/png_small/multimeter.png" width="36" alt="multimeter" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/hvac-technician/png_small/furnace.png" width="36" alt="furnace" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/house-cleaning/png_small/spray_bottle.png" width="36" alt="spray bottle" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/landscaper/png_small/leaf_blower.png" width="36" alt="leaf blower" />
+    <img src="https://raw.githubusercontent.com/michaelbollin/sector-icons/main/icons/plumber/png_small/plunger.png" width="36" alt="plunger" />
+  </p>
+
 ## Contact
 
 [foodiconpack.com/contact](https://foodiconpack.com/contact)
