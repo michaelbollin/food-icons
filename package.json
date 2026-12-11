@@ -1,7 +1,7 @@
 {
   "name": "food-icon-pack",
-  "version": "1.0.0",
-  "description": "743+ free Classic food icons as React components (SVG). CC BY 4.0.",
+  "version": "1.1.0",
+  "description": "743 free Classic food icons as SVG files and React components. CC BY 4.0.",
   "license": "CC-BY-4.0",
   "type": "module",
   "sideEffects": false,
@@ -19,10 +19,15 @@
     "svg",
     "react",
     "food-icons",
-    "outline-icons"
+    "outline-icons",
+    "free-icons",
+    "svg-icons",
+    "icon-pack"
   ],
   "files": [
     "react/dist",
+    "icons/*/svg/*.svg",
+    "icons/meta.json",
     "LICENSE",
     "README.md"
   ],
@@ -32,6 +37,7 @@
       "import": "./react/dist/index.js",
       "default": "./react/dist/index.js"
     },
+    "./icons/*": "./icons/*",
     "./package.json": "./package.json"
   },
   "peerDependencies": {
@@ -46,5 +52,10 @@
   "scripts": {
     "build:react": "node scripts/build-react.mjs && tsc -p react/tsconfig.json",
     "prepublishOnly": "npm run build:react"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
   }
 }

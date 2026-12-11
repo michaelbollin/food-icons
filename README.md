@@ -36,6 +36,8 @@ import { Apple, Pizza, BlackCoffee } from "food-icon-pack/react";
 <Pizza size={24} className="text-orange-600" />
 ```
 
+Plain SVG, no React needed: `food-icon-pack/icons/dishes/svg/pizza.svg` (for example `import url from "food-icon-pack/icons/dishes/svg/pizza.svg"` in Vite or Next.js).
+
 Regenerate components after syncing SVGs: `npm run build:react` (see [CONTRIBUTING.md](CONTRIBUTING.md)). Seven icons exist in more than one category; those exports are prefixed (`IngredientsBeer`, `BeveragesBeer`, etc.).
 
 ## What's in this repo
